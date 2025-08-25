@@ -1,0 +1,14 @@
+**************************** cora dataset ******************************
+**************************** glattcd model ******************************
+The Number of Selected Structural Communities: 9151 80 325 443 523 155 536 88 96
+Start training 0.0_0.001_0.0 loss para!!!=================================
+Loading 440th epoch for testing
+Start testing !!!
+The result of Global-Local Attention model:-----------------
+	min DBI: 0.25121786834061743 
+	max Q: 0.7228296197145423 
+	max NMI: 0.5065176514231547 
+	max ACC: 0.6528803545051699 
+	max F1: 0.6355 
+	max ARI: 0.4507734942442432
+The running time:402.55133389495313s

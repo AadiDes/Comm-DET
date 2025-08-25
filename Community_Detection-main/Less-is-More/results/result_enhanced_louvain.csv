@@ -1,0 +1,16 @@
+Start training with model enhanced!!!=================================
+**************************** cora dataset ******************************
+**************************** enhanced model ******************************
+Use Louvain: True, Mod weight: 1.0, CE weight: 0.5, DBI weight: 0.1
+The Number of Selected Structural Communities: 9151 80 325 443 523 155 536 88 96
+Start training with model enhanced!!!=================================
+Loading 951th epoch for testing
+Start testing !!!
+The result of Enhanced GLAttCD with Louvain:-----------------
+	min DBI: 0.3633172059972076 
+	max Q: 0.757746968441001 
+	max NMI: 0.6392931237097956 
+	max ACC: 0.7418759231905465 
+	max F1: 0.7125 
+	max ARI: 0.5720027843393947
+The running time:259.0712684853934s

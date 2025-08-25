@@ -1,0 +1,14 @@
+**************************** cora dataset ******************************
+**************************** dgi model ******************************
+The Number of Selected Structural Communities: 9151 80 325 443 523 155 536 88 96
+Start training 0.0_0.001_0.0 loss para!!!=================================
+Loading 119th epoch for testing
+Start testing !!!
+The result of 0.0_0.001_0.0 loss para:-----------------
+	min DBI: 0.47628237822742747 
+	max Q: 0.7655578698914078 
+	max NMI: 0.5667974510541492 
+	max ACC: 0.6824224519940916 
+	max F1: 0.6621 
+	max ARI: 0.4980369295167417
+The running time:68.56360119301826s
